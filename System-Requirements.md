@@ -1,5 +1,5 @@
 # The document below contains:
-*  A introduction and description of TimeShare
+*  An introduction and description of TimeShare
 *  Objectives
 *  System Requirements:
 > * Function Requirements    
