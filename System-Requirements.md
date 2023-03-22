@@ -2,7 +2,7 @@
 *  An introduction and description of TimeShare
 *  Objectives
 *  System Requirements:
-> * Function Requirements    
+> * Functional Requirements    
 > * Non-Functional Requirements
 *  Use case diagram
 
