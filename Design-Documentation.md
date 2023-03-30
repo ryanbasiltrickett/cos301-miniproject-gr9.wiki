@@ -38,6 +38,7 @@ We chose this name as we felt it encapsulates what our app is about the most. Sh
 # Logo
 ## Ideas
 <img width="441" alt="Screenshot 2023-03-30 at 13 54 52" src="https://user-images.githubusercontent.com/90754133/228828268-1253a1fc-3a8c-4771-8e66-5f0861f9bb05.png">
+
 ## Final
 <img width="296" alt="Screenshot 2023-03-30 at 13 55 05" src="https://user-images.githubusercontent.com/90754133/228828287-6cc344d4-4060-4c56-aeab-a7b8c96b7b29.png">
 We chose two images as our logo. The hourglass represents the time that we use as a currency on our app. The gradient is made using the colour scheme that we chose for our app. 
