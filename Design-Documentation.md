@@ -14,8 +14,10 @@ Final design took previous wireframes into consideration. Has aspects from most 
 # Colour Scheme
 ## Ideas
 <img width="555" alt="Screenshot 2023-03-30 at 13 52 06" src="https://user-images.githubusercontent.com/90754133/228827682-ab411346-f4df-4270-99b8-533b8d352686.png">
+
 ## Final
 <img width="278" alt="Screenshot 2023-03-30 at 13 52 22" src="https://user-images.githubusercontent.com/90754133/228827755-b3b5336f-3ffa-42c7-bf82-54e0e8abb6c9.png">
+
 We decided to use the first colour for actions and the second colour for accents. 
 Background Colour - #FCFCFC 
 Background Shaded boxes - #B9D4DB 
