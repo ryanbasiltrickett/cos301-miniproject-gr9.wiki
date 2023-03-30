@@ -19,11 +19,11 @@ Final design took previous wireframes into consideration. Has aspects from most 
 <img width="278" alt="Screenshot 2023-03-30 at 13 52 22" src="https://user-images.githubusercontent.com/90754133/228827755-b3b5336f-3ffa-42c7-bf82-54e0e8abb6c9.png">
 
 We decided to use the first colour for actions and the second colour for accents. 
-Background Colour - #FCFCFC 
-Background Shaded boxes - #B9D4DB 
-Accent colour - #DE5B6D 
-Action colour (For any intractable items) - #478BA2 
-Black - #080808
+* Background Colour - #FCFCFC 
+* Background Shaded boxes - #B9D4DB 
+* Accent colour - #DE5B6D 
+* Action colour (For any intractable items) - #478BA2 
+* Black - #080808
 
 # App Name
 ## Ideas
