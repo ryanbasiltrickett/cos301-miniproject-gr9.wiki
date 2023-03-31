@@ -50,5 +50,5 @@
 * **Usability:** Easy-to-use	
 * **Maintainability:** The app should be modular for easy updates and modifications.
 
-## Use Case Diagram:
+## Use Case Diagram
 ![Use Case Diagram](http://usecase)
