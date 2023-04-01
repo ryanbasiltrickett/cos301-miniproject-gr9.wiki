@@ -43,7 +43,7 @@
 1. Notification when time is running out
 
 ## Non-Functional Requirements
-* **Performance:** high volume of users without slowdown. Response time (the app should have a fast response time with the majority of the users) and * * * **Scalability:** (for the growing number of users).
+* **Performance:** high volume of users without slowdown. Response time (the app should have a fast response time with the majority of the users)
 * **Security:** Data protection (encryption) and authentication
 * **Privacy:** The app must adhere to privacy regulations
 * **Availability:** minimal downtime
