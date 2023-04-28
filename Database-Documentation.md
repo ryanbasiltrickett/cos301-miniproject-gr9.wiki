@@ -19,6 +19,8 @@ Firestore organizes data into collections of documents. We decided on collection
 * A location tag for the post
 * The time that the post was published
 
+![Screenshot 2023-04-28 233654](https://user-images.githubusercontent.com/106686456/235258935-fda32a27-7334-4627-b969-20f6f5676bda.png)
+
 ### Users:
 * An ID for the user
 * An email for the user
@@ -27,10 +29,15 @@ Firestore organizes data into collections of documents. We decided on collection
 * A user’s publicly shown name
 * Time remaining for the user
 
+![Screenshot 2023-04-28 233748](https://user-images.githubusercontent.com/106686456/235258962-9e1f1fe1-b23a-4173-a3fa-6204b1d7adb6.png)
+
 ### Likes:
 * The ID of the post that was liked
 * The ID of the user that liked the post
 * A value for the like
+
+![Screenshot 2023-04-28 233724](https://user-images.githubusercontent.com/106686456/235258984-6dfe095f-3b95-4ed2-be60-e96305d248c5.png)
+
 
 ## Consistency Model
 We implemented an eventual consistency model in our database, which allows for higher performance and availability at the cost of temporary data inconsistencies. This model is well-suited for our application, as most of the data we store is not highly sensitive, and small inconsistencies can be tolerated.
