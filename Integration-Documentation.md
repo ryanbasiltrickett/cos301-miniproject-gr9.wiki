@@ -135,7 +135,8 @@ location | required | The location of the post
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c4d55d-7fff-2f16-9b35-ba12771f6d1a"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">POSTS INTERFACES</span></p><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Comment</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h1>POSTS INTERFACES</h1>
+<h3>Comment</h3>
 
 parameter | required/optional | description
 -- | -- | --
@@ -147,7 +148,7 @@ username | required | The name of the user commenting
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-7950e09e-7fff-929f-4e2e-c30aaab50184"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Delete Post&nbsp;</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h3>Delete Post&nbsp;</h3>
 
 parameter | required/optional | description
 -- | -- | --
@@ -157,7 +158,7 @@ postId | required | The postId needed to remove post
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-aca61afb-7fff-bfb8-b4ce-fb806ca829f2"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Likes</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h3>Likes</h3>
 
 parameter | required/optional | description
 -- | -- | --
@@ -169,7 +170,8 @@ value | required | The number of like for the post
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1d865c4b-7fff-171c-129e-4e760bbd15c2"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13.999999999999998pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">PROFILE INTERFACES</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Account details</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h1>PROFILE INTERFACES</h1>
+<h3>Account details</h3>
 
 parameter | required/optional | description
 -- | -- | --
@@ -187,7 +189,7 @@ status | required | state in which the user profile is in
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-334a458a-7fff-5d6b-b2d4-44b806322f24"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">ADDRESS DETAILS</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h3>ADDRESS DETAILS</h3>
 
 parameter | required/optional | description
 -- | -- | --
@@ -199,7 +201,7 @@ status | optional | Status of the profile
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-27fe8feb-7fff-a5a3-34c3-ef63d612e4de"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">CONTACT DETAILS</span></p><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h3>CONTACT DETAILS</h3>
 
 parameter | required/optional | description
 -- | -- | --
@@ -210,7 +212,7 @@ status | optional | Status of profile
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-860db67a-7fff-dd80-7d0d-47798b45b4d1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">OCCUPATION DETAILS</span></p><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h3>OCCUPATION DETAILS</h3>
 
 parameter | required/optional | description
 -- | -- | --
@@ -222,7 +224,7 @@ status | optional | Status of the profile
 </body>
 
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-80376db2-7fff-1817-5284-5f43035b7773"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">PERSONAL DETAILS</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+<h3>PERSONAL DETAILS</h3>
 
 parameter | required/optional | description
 -- | -- | --
