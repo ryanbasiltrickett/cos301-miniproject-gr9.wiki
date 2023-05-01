@@ -1,4 +1,3 @@
-# Integration Documentation
 
 
 <html>
